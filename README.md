@@ -19,6 +19,7 @@ Largely local development & release pushes, aka squashing. Some might call that 
 
 ## 🛠️ Recent projects
 
+- **[HiveCheck](https://github.com/ellipticbean/HiveCheck)**: a Ruby tool that checks a music library for missing album art and messy tags
 - **[DiscoBee](https://github.com/ellipticbean/DiscoBee)**: a MusicBee plugin that shows what you're playing on Discord, with album covers
 - **[S4 Mod Toolkit](https://github.com/ellipticbean/S4ModToolkit)**: a free Sims 4 mod manager that tracks mods from any site
 - **[Sims Challenge Roller](https://ellipticbean.github.io/sims-challenge-roller/)**: rolls random Sims 4 challenges, legacies and builds
