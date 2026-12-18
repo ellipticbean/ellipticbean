@@ -1,0 +1,21 @@
+# Hi, I'm Raven 👋
+
+coder • crocheter • uhhhh
+
+I make bots, websites, and little apps for the games I play... now that my degree is obsolete :)
+
+🌲 **Portfolio:** [raven-portfolio-v2.ellipticbean.workers.dev](https://raven-portfolio-v2.ellipticbean.workers.dev)
+
+## 📊 GitHub Stats
+
+<p>
+  <img src="./profile/stats.svg" alt="Raven's GitHub stats" height="165" />
+  <img src="./profile/top-langs.svg" alt="Raven's most used languages" height="165" />
+</p>
+
+## 🛠️ Recent projects
+
+- **[DiscoBee](https://github.com/ellipticbean/DiscoBee)**: a MusicBee plugin that shows what you're playing on Discord, with album covers
+- **[S4 Mod Toolkit](https://github.com/ellipticbean/S4ModToolkit)**: a free Sims 4 mod manager that tracks mods from any site
+- **[Sims Challenge Roller](https://ellipticbean.github.io/sims-challenge-roller/)**: rolls random Sims 4 challenges, legacies and builds
+- **[Scrobble City](https://ellipticbean.github.io/scrobble-city/)**: a pixel-art city built from your Last.fm history
