@@ -3,6 +3,8 @@
 coder • crocheter • uhhhh
 
 I make bots, websites, and little apps for the games I play... now that my degree is obsolete :)
+~~AI~~
+Largely local development & release pushes, aka squashing. Some might call that throwing code over the wall. Sorry (not).
 
 🌲 **Portfolio:** [raven-portfolio-v2.ellipticbean.workers.dev](https://raven-portfolio-v2.ellipticbean.workers.dev)
 
