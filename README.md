@@ -1,4 +1,4 @@
-# Hi, I'm Raven 👋
+# Hi! I'm Raven :D
 
 coder • crocheter • uhhhh
 
