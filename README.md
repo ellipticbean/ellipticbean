@@ -9,8 +9,8 @@ I make bots, websites, and little apps for the games I play... now that my degre
 ## 📊 GitHub Stats
 
 <p>
-  <img src="./profile/stats.svg" alt="Raven's GitHub stats" height="165" />
-  <img src="./profile/top-langs.svg" alt="Raven's most used languages" height="165" />
+  <img src="./profile/stats.svg" alt="Raven's GitHub stats" />
+  <img src="./profile/top-langs.svg" alt="Raven's most used languages" />
 </p>
 
 ## 🛠️ Recent projects
