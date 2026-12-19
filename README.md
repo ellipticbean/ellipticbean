@@ -4,7 +4,7 @@ coder • crocheter • uhhhh
 
 I make bots, websites, and little apps for the games I play... now that my degree is obsolete :)
 
-### ~~AI~~
+Certified AI slop hater
 
 Largely local development & release pushes, aka squashing. Some might call that throwing code over the wall. Sorry (not).
 
